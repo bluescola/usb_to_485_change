@@ -81,7 +81,7 @@ GenerateClassCluster=0
 DocumentUniqueId=LJXCRWOB
 
 [Document3]
-DocumentPath=..\..\My_Library\General.PCBLIB
+DocumentPath=General.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -95,10 +95,10 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=FBEXKGOR
+DocumentUniqueId=
 
 [Document4]
-DocumentPath=..\..\My_Library\General.SchLib
+DocumentPath=General.PCBLIB
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -112,14 +112,10 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=UKEETWSS
+DocumentUniqueId=
 
 [GeneratedDocument1]
 DocumentPath=Project Outputs for usb_to_485_change\Design Rule Check - usb_to_485_change.html
-DItemRevisionGUID=
-
-[GeneratedDocument2]
-DocumentPath=..\..\My_Library\General.cmp
 DItemRevisionGUID=
 
 [Configuration1]
