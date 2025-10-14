@@ -1,0 +1,10 @@
+# Treat all files as binary by default
+* binary
+
+# Re-enable text processing for specific file types
+*.c text
+*.h text
+*.md text
+*.txt text
+.gitignore text
+.gitattributes text
